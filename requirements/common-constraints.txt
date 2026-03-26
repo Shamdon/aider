@@ -454,7 +454,7 @@ regex==2026.1.15
     #   nltk
     #   tiktoken
     #   transformers
-requests==2.32.5
+requests==2.33.0
     # via
     #   google-api-core
     #   google-cloud-bigquery
